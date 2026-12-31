@@ -6,7 +6,7 @@
 
 **Please read first.** The projects were analysed from their README and their code, with the help of an AI. None was installed, and no doctor reviewed this list. A project in the list is not a recommendation, and none of this is medical advice. Health data that you show to an assistant go to the company that runs it.
 
-**Useful pages:** [What each AI allows](analysis/ai-clients.md) · [Being listed by Claude and ChatGPT](analysis/directories.md) · [Patterns worth copying](analysis/patterns.md) · [Data for machines](data/projects.json)
+**Useful pages:** [What each AI allows](analysis/ai-clients.md) · [Being listed by Claude and ChatGPT](analysis/directories.md) · [Patterns worth copying](analysis/patterns.md) · [Personal records in depth](analysis/personal-records.md) · [Data for machines](data/projects.json)
 
 <!-- This file is written by scripts/render.py. Change data/projects.json or scripts/intro.md. -->
 
@@ -89,7 +89,7 @@ Made-up patients and questions.
 | [syntropy-health](projects/syntropy-health.md) | ● | · | ● | ◐ | · | · | ◐ | ● | ● | · | · | · | ● | · |
 | [ownhealth](projects/ownhealth.md) | ● | ● | ● | ● | ● | · | ◐ | ● | · | ● | · | ● | ● | · |
 | [cairn](projects/cairn.md) | ● | ◐ | · | ◐ | ● | ● | ● | ● | ● | · | · | ◐ | ● | · |
-| [health-os](projects/health-os.md) | ● | ● | · | ● | · | ● | ● | ● | · | · | ◐ | ● | ● | · |
+| [health-os](projects/health-os.md) | ● | ● | · | ● | ● | ● | ● | ● | · | · | ◐ | ● | ● | · |
 | [peakfade](projects/peakfade.md) | · | · | · | ● | ● | ◐ | ● | ● | · | · | ● | · | ● | · |
 | [botkin](projects/botkin.md) | ● | ● | · | ◐ | ● | ● | ● | ● | ● | · | ● | · | ● | · |
 | [nutrition-mcp](projects/nutrition-mcp.md) | · | · | · | · | · | ● | ● | ◐ | · | · | · | · | ● | ● |
@@ -123,7 +123,7 @@ Made-up patients and questions.
 | [mirobody](projects/mirobody.md) | ● | ◐ | · | · | ● | ● | ● | · | · | ● | · |
 | [roadmap](projects/roadmap.md) | ● | ● | ● | · | · | ● | ● | ● | ● | ● | ● |
 | [syntropy-health](projects/syntropy-health.md) | · | · | · | · | · | ● | ● | ◐ | · | ● | ● |
-| [ownhealth](projects/ownhealth.md) | ● | ● | ● | · | · | · | ● | ● | · | ● | ◐ |
+| [ownhealth](projects/ownhealth.md) | ● | ● | ● | · | · | · | ● | ● | · | ● | ● |
 | [cairn](projects/cairn.md) | ● | ● | ● | · | ● | · | ● | ● | · | ● | · |
 | [health-os](projects/health-os.md) | ● | ● | ● | · | · | ● | · | · | · | ● | · |
 | [peakfade](projects/peakfade.md) | ● | · | ● | ● | · | · | ● | ● | ● | ● | · |

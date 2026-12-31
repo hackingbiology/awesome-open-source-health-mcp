@@ -28,7 +28,7 @@ Local health record whose safety checks are plain code: critical values, screeni
 | Labs from PDF or photo | ● | lab results taken from a document |
 | Clinical records | · | FHIR, patient portals or medical documents |
 | Medicines | ● | medicines a person takes, or data on medicines |
-| Supplements | · | supplements a person takes, or data on supplements |
+| Supplements | ● | supplements a person takes, or data on supplements |
 | Nutrition | ● | food and nutrients |
 | Body measures | ● | weight, blood pressure and similar |
 | Wearables | ● | data of phones and devices |

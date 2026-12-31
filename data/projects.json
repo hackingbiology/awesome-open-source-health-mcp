@@ -375,7 +375,7 @@
     "oauth": "yes",
     "hosted": "not_found",
     "self_host": "yes",
-    "export": "partial"
+    "export": "yes"
    },
    "mcp_tools": {
     "count": 22,
@@ -506,7 +506,7 @@
     "lab_files": "yes",
     "clinical_records": "not_found",
     "medicines": "yes",
-    "supplements": "not_found",
+    "supplements": "yes",
     "nutrition": "yes",
     "body": "yes",
     "wearables": "yes",

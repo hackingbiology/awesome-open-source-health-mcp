@@ -49,7 +49,7 @@ Self-hosted labs, documents, devices and genome, with a source behind every valu
 | Sign-in for MCP (OAuth) | ● | the MCP connection uses OAuth |
 | Hosted by the author | · | the author runs a public address |
 | Own server | ● | instructions to run it on your own server |
-| Export | ◐ | the person can take the data out |
+| Export | ● | the person can take the data out |
 
 ● yes · ◐ in part or not clear · `·` not found, which does not mean missing
 
