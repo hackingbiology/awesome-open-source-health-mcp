@@ -1,0 +1,2440 @@
+{
+ "schema": 1,
+ "values": {
+  "yes": "found in the README or in the code of the analysed version",
+  "partial": "only in part, or not clear from README and code",
+  "not_found": "not found; it does not mean that it is missing"
+ },
+ "features": [
+  {
+   "key": "labs",
+   "label": "Lab results",
+   "meaning": "stores or serves lab results"
+  },
+  {
+   "key": "lab_files",
+   "label": "Labs from PDF or photo",
+   "meaning": "lab results taken from a document"
+  },
+  {
+   "key": "clinical_records",
+   "label": "Clinical records",
+   "meaning": "FHIR, patient portals or medical documents"
+  },
+  {
+   "key": "medicines",
+   "label": "Medicines",
+   "meaning": "medicines a person takes, or data on medicines"
+  },
+  {
+   "key": "supplements",
+   "label": "Supplements",
+   "meaning": "supplements a person takes, or data on supplements"
+  },
+  {
+   "key": "nutrition",
+   "label": "Nutrition",
+   "meaning": "food and nutrients"
+  },
+  {
+   "key": "body",
+   "label": "Body measures",
+   "meaning": "weight, blood pressure and similar"
+  },
+  {
+   "key": "wearables",
+   "label": "Wearables",
+   "meaning": "data of phones and devices"
+  },
+  {
+   "key": "workouts",
+   "label": "Workouts",
+   "meaning": "training sessions"
+  },
+  {
+   "key": "genome",
+   "label": "Genome",
+   "meaning": "genetic findings"
+  },
+  {
+   "key": "symptoms",
+   "label": "Symptoms",
+   "meaning": "symptoms or how the person feels"
+  },
+  {
+   "key": "due_plan",
+   "label": "What is due",
+   "meaning": "tells which checks are due"
+  },
+  {
+   "key": "trends",
+   "label": "Trends",
+   "meaning": "changes over time, computed by the software"
+  },
+  {
+   "key": "reference",
+   "label": "Reference data",
+   "meaning": "terms, literature, food or medicine databases"
+  },
+  {
+   "key": "write",
+   "label": "Write through MCP",
+   "meaning": "the assistant can add or change data"
+  },
+  {
+   "key": "confirm",
+   "label": "Review step",
+   "meaning": "data sent by the assistant waits for a yes"
+  },
+  {
+   "key": "correct",
+   "label": "Correct or undo",
+   "meaning": "a recorded item can be corrected, edited or undone through MCP"
+  },
+  {
+   "key": "cards",
+   "label": "Cards in the chat",
+   "meaning": "MCP Apps interface"
+  },
+  {
+   "key": "skills",
+   "label": "Skill files",
+   "meaning": "ships SKILL.md files for assistants"
+  },
+  {
+   "key": "stdio",
+   "label": "Local connection (stdio)",
+   "meaning": "runs beside the assistant on the computer"
+  },
+  {
+   "key": "http",
+   "label": "Remote connection (HTTP)",
+   "meaning": "can be reached at an address"
+  },
+  {
+   "key": "oauth",
+   "label": "Sign-in for MCP (OAuth)",
+   "meaning": "the MCP connection uses OAuth"
+  },
+  {
+   "key": "hosted",
+   "label": "Hosted by the author",
+   "meaning": "the author runs a public address"
+  },
+  {
+   "key": "self_host",
+   "label": "Own server",
+   "meaning": "instructions to run it on your own server"
+  },
+  {
+   "key": "export",
+   "label": "Export",
+   "meaning": "the person can take the data out"
+  }
+ ],
+ "projects": [
+  {
+   "id": "mirobody",
+   "repo": "thetahealth/mirobody",
+   "url": "https://github.com/thetahealth/mirobody",
+   "category": "records",
+   "summary": "Self-hosted health record that puts lab reports, devices, photos and genetic files into one standard of names and units.",
+   "licence": "Apache-2.0",
+   "language": "Python",
+   "analysis": {
+    "version": "1.6.7",
+    "commit": "ccd3f0c",
+    "commit_date": "2026-12-30",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "yes",
+    "lab_files": "yes",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "not_found",
+    "wearables": "yes",
+    "workouts": "not_found",
+    "genome": "yes",
+    "symptoms": "yes",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "partial",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "yes",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Upload a report and see the result join the trend of the same test, also when laboratories name it differently",
+    "Ask questions with the file behind every number",
+    "Use the terminology engine alone, offline, as MCP tools",
+    "Run everything on one machine with local models"
+   ],
+   "limits": [
+    "Reading documents needs a model API key, or local models with 16 GB of memory",
+    "The MCP link from the app expires, 10 days by default"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 2032,
+    "last_push": "2026-12-30",
+    "latest_release": "1.6.7",
+    "archived": false
+   }
+  },
+  {
+   "id": "roadmap",
+   "repo": "DrBradStanfield/roadmap",
+   "url": "https://github.com/DrBradStanfield/roadmap",
+   "category": "records",
+   "summary": "Personal record in one JSON file kept in the person's own cloud, with a preventive plan that cites its sources.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "v1.0.2",
+    "commit": "43a7aac",
+    "commit_date": "2026-12-31",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "yes",
+    "lab_files": "yes",
+    "clinical_records": "not_found",
+    "medicines": "yes",
+    "supplements": "yes",
+    "nutrition": "not_found",
+    "body": "yes",
+    "wearables": "not_found",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "yes",
+    "trends": "partial",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "yes",
+    "correct": "yes",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "yes",
+    "self_host": "yes",
+    "export": "yes"
+   },
+   "mcp_tools": {
+    "count": 9,
+    "names": [
+     "read_record",
+     "get_plan",
+     "add_measurement",
+     "add_lab_values",
+     "correct_value",
+     "update_profile",
+     "import_documents",
+     "file_results",
+     "report_feedback"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Read the record and the plan from Claude or ChatGPT",
+    "Drop a lab file in the chat: the assistant reads it, the server checks names and units, the person confirms",
+    "Correct a value: the old one stays, marked as an error",
+    "Report a missing function from the chat"
+   ],
+   "limits": [
+    "Hosted connection only with Dropbox or Google Drive",
+    "Not listed in the ChatGPT directory: declined as a health app on 2026-10-29, by the author's own account"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 13,
+    "last_push": "2026-12-31",
+    "latest_release": "v1.0.2",
+    "archived": false
+   }
+  },
+  {
+   "id": "syntropy-health",
+   "repo": "EnriqueNeyra/syntropy-health",
+   "url": "https://github.com/EnriqueNeyra/syntropy-health",
+   "category": "records",
+   "summary": "Self-hosted record from US patient portals, Apple Health, Oura, WHOOP and Garmin.",
+   "licence": "AGPL-3.0",
+   "language": "Python",
+   "analysis": {
+    "version": "v1.11.2",
+    "commit": "c123714",
+    "commit_date": "2026-12-30",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "yes",
+    "lab_files": "not_found",
+    "clinical_records": "yes",
+    "medicines": "partial",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "partial",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "partial",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "yes"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "See years of labs from every hospital on one chart",
+    "Let an assistant read the records, never change them",
+    "Export as FHIR or CSV"
+   ],
+   "limits": [
+    "Patient portals only for the United States",
+    "The phone apps are free but not open source"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 22,
+    "last_push": "2026-12-31",
+    "latest_release": "v1.11.2",
+    "archived": false
+   }
+  },
+  {
+   "id": "ownhealth",
+   "repo": "GeiserX/OwnHealth",
+   "url": "https://github.com/GeiserX/OwnHealth",
+   "category": "records",
+   "summary": "Self-hosted labs, documents, devices and genome, with a source behind every value and no AI inside.",
+   "licence": "AGPL-3.0",
+   "language": "Rust",
+   "analysis": {
+    "version": "v1.0.6",
+    "commit": "183f48f",
+    "commit_date": "2026-12-31",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "yes",
+    "lab_files": "yes",
+    "clinical_records": "yes",
+    "medicines": "yes",
+    "supplements": "yes",
+    "nutrition": "not_found",
+    "body": "partial",
+    "wearables": "yes",
+    "workouts": "not_found",
+    "genome": "yes",
+    "symptoms": "not_found",
+    "due_plan": "yes",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "yes",
+    "correct": "yes",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "not_found",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "partial"
+   },
+   "mcp_tools": {
+    "count": 22,
+    "names": [
+     "check_drug",
+     "get_cycle_history",
+     "get_document_page",
+     "get_family_history",
+     "get_genome_findings",
+     "get_health_status",
+     "get_note",
+     "get_source",
+     "get_timeline",
+     "get_trend",
+     "get_wearables",
+     "list_care_directives",
+     "list_cycle_entries",
+     "list_documents",
+     "list_genome_comparisons",
+     "list_notes",
+     "list_pending_documents",
+     "list_profiles",
+     "list_records",
+     "lookup_variant",
+     "propose_change",
+     "search_observations"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Follow lab results from PDF, each linked to page and position",
+    "Review uncertain results before they count",
+    "See which screenings and vaccines are due, for Spain and the US",
+    "Let the assistant propose a change"
+   ],
+   "limits": [
+    "The person runs the server",
+    "No hosted version found"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 14,
+    "last_push": "2026-12-31",
+    "latest_release": "v1.0.6",
+    "archived": false
+   }
+  },
+  {
+   "id": "cairn",
+   "repo": "zilet/cairn",
+   "url": "https://github.com/zilet/cairn",
+   "category": "records",
+   "summary": "Self-hosted wellness coach over training, food, sleep and labs; states more than 300 MCP tools.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "v2.10.0",
+    "commit": "d71da3b",
+    "commit_date": "2026-12-22",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "yes",
+    "lab_files": "partial",
+    "clinical_records": "not_found",
+    "medicines": "partial",
+    "supplements": "yes",
+    "nutrition": "yes",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "partial",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "yes",
+    "correct": "yes",
+    "cards": "not_found",
+    "skills": "yes",
+    "stdio": "not_found",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Ask what to do today and see the reasons",
+    "Describe a meal in words and correct it row by row",
+    "Undo a change made by the coach"
+   ],
+   "limits": [
+    "A very long tool list may be hard for small models",
+    "Needs an own AI subscription for the coach"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 13,
+    "last_push": "2026-12-28",
+    "latest_release": "v2.10.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "health-os",
+   "repo": "andronaft/health-os",
+   "url": "https://github.com/andronaft/health-os",
+   "category": "records",
+   "summary": "Local health record whose safety checks are plain code: critical values, screening calendar, weekly report.",
+   "licence": "AGPL-3.0",
+   "language": "Python",
+   "analysis": {
+    "version": "v0.6.0",
+    "commit": "b875752",
+    "commit_date": "2026-12-27",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "yes",
+    "lab_files": "yes",
+    "clinical_records": "not_found",
+    "medicines": "yes",
+    "supplements": "not_found",
+    "nutrition": "yes",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "partial",
+    "due_plan": "yes",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "yes",
+    "correct": "yes",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "not_found",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 44,
+    "names": [
+     "approve_staged_source",
+     "check_data_quality",
+     "check_medication_safety",
+     "correct_pending_observation",
+     "crisis_resources",
+     "delete_meal",
+     "get_allergies",
+     "get_anomalies",
+     "get_diagnoses",
+     "get_emergency_packet",
+     "get_habits",
+     "get_health_summary",
+     "get_medications",
+     "get_open_results",
+     "get_screening_recommendations",
+     "get_timeline",
+     "get_trend",
+     "get_weekly_report",
+     "list_meal_templates",
+     "list_pending_reviews",
+     "log_from_template",
+     "log_meal",
+     "map_pending_observation",
+     "mark_shown_to_doctor",
+     "nutrition_report",
+     "prepare_doctor_visit",
+     "query_food",
+     "query_nutrition",
+     "query_observations",
+     "record_allergy",
+     "record_diagnosis",
+     "record_habit",
+     "record_medication",
+     "reject_pending_observation",
+     "salt_and_blood_pressure",
+     "save_meal_template",
+     "set_profile",
+     "sql_query",
+     "stage_lab_panel",
+     "stop_medication",
+     "update_habit",
+     "update_meal",
+     "update_medication"
+    ],
+    "names_complete": false
+   },
+   "person_can": [
+    "Give a lab PDF to the assistant: values wait as pending until approved",
+    "See trends and unusual values against the own baseline",
+    "Prepare a doctor visit"
+   ],
+   "limits": [
+    "Connection only on the same computer",
+    "Risk calculators check the age range only: the formulas are not there yet"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 3,
+    "last_push": "2026-12-29",
+    "latest_release": "v0.6.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "peakfade",
+   "repo": "CrankAddict/peakfade",
+   "url": "https://github.com/CrankAddict/peakfade",
+   "category": "records",
+   "summary": "Log for GLP-1 and any other medicine or supplement, with an estimated level over time.",
+   "licence": "AGPL-3.0",
+   "language": "JavaScript",
+   "analysis": {
+    "version": null,
+    "commit": "71baaf8",
+    "commit_date": "2026-12-27",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "yes",
+    "supplements": "yes",
+    "nutrition": "partial",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "yes",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "not_found",
+    "correct": "yes",
+    "cards": "yes",
+    "skills": "not_found",
+    "stdio": "not_found",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "yes",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Log doses, side effects and weight from the chat",
+    "See the level chart as a card in the chat",
+    "Give read, write and delete permission separately"
+   ],
+   "limits": [
+    "Levels are model estimates, as the author states",
+    "Code contributions are not accepted yet"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 3,
+    "last_push": "2026-12-27",
+    "latest_release": null,
+    "archived": false
+   }
+  },
+  {
+   "id": "botkin",
+   "repo": "botkin-health/Botkin",
+   "url": "https://github.com/botkin-health/Botkin",
+   "category": "records",
+   "summary": "Health companion in Telegram: food by photo, voice or text, labs, supplements and devices.",
+   "licence": "AGPL-3.0",
+   "language": "Python",
+   "analysis": {
+    "version": "v0.4.0",
+    "commit": "c164c54",
+    "commit_date": "2026-12-29",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "yes",
+    "lab_files": "yes",
+    "clinical_records": "not_found",
+    "medicines": "partial",
+    "supplements": "yes",
+    "nutrition": "yes",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "yes",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "yes",
+    "correct": "yes",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "not_found",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "partial"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Confirm a food card before it is saved",
+    "Read labs from PDF or photo",
+    "Use own data from Claude through MCP",
+    "Create a PDF for the doctor"
+   ],
+   "limits": [
+    "Interface in Russian",
+    "Alpha, used by a small group"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 2,
+    "last_push": "2026-12-28",
+    "latest_release": "v0.4.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "nutrition-mcp",
+   "repo": "akutishevsky/nutrition-mcp",
+   "url": "https://github.com/akutishevsky/nutrition-mcp",
+   "category": "nutrition",
+   "summary": "Food, water, weight and sleep log used by talking to the assistant.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "v1.38.0",
+    "commit": "c1185d5",
+    "commit_date": "2026-12-28",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "yes",
+    "body": "yes",
+    "wearables": "partial",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "yes",
+    "write": "yes",
+    "confirm": "partial",
+    "correct": "yes",
+    "cards": "yes",
+    "skills": "not_found",
+    "stdio": "not_found",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "yes",
+    "self_host": "yes",
+    "export": "yes"
+   },
+   "mcp_tools": {
+    "count": 61,
+    "names": [
+     "bulk_import_meals",
+     "confirm_planned_meal",
+     "delete_account",
+     "delete_active_calories",
+     "delete_body_measurement",
+     "delete_meal",
+     "delete_planned_meal",
+     "delete_saved_meal",
+     "delete_sleep",
+     "delete_water",
+     "delete_weight",
+     "export_all_data",
+     "get_active_calories",
+     "get_body_measurements",
+     "get_current_time",
+     "get_digest",
+     "get_food_macros",
+     "get_goal_progress",
+     "get_meal_patterns",
+     "get_meal_plan",
+     "get_meals_by_date",
+     "get_meals_by_date_range",
+     "get_meals_today",
+     "get_nutrition_goals",
+     "get_nutrition_summary",
+     "get_profile",
+     "get_saved_meals",
+     "get_sleep",
+     "get_trends",
+     "get_water_by_date",
+     "get_water_today",
+     "get_weight_by_date",
+     "get_weight_by_date_range",
+     "get_weight_today",
+     "get_weight_trends",
+     "log_active_calories",
+     "log_body_measurement",
+     "log_meal",
+     "log_saved_meal",
+     "log_sleep",
+     "log_water",
+     "log_weight",
+     "lookup_barcode",
+     "plan_meal",
+     "save_meal",
+     "search_foods",
+     "search_meals",
+     "set_activity_credit",
+     "set_alcohol_tracking",
+     "set_language",
+     "set_length_unit",
+     "set_nutrition_goals",
+     "set_timezone",
+     "set_weight_unit",
+     "set_widget_display",
+     "start_meal_import",
+     "update_body_measurement",
+     "update_meal",
+     "update_planned_meal",
+     "update_saved_meal",
+     "update_weight"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Log a meal from text or photo",
+    "See cards with what is left today",
+    "Look up foods in USDA FoodData Central and Open Food Facts",
+    "Export everything or delete the account from the chat"
+   ],
+   "limits": [
+    "The assistant estimates what is not in a database"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 134,
+    "last_push": "2026-12-28",
+    "latest_release": "v1.38.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "mcp-opennutrition",
+   "repo": "deadletterq/mcp-opennutrition",
+   "url": "https://github.com/deadletterq/mcp-opennutrition",
+   "category": "nutrition",
+   "summary": "Food composition database with more than 300,000 items and barcode search.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": null,
+    "commit": "cbea835",
+    "commit_date": "2026-11-02",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "yes",
+    "body": "not_found",
+    "wearables": "not_found",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "not_found",
+    "reference": "yes",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 4,
+    "names": [
+     "get-food-by-ean13",
+     "get-food-by-id",
+     "get-foods",
+     "search-food-by-name"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Search a food by name or barcode",
+    "Read its nutrients"
+   ],
+   "limits": [
+    "Reference data only: no personal log"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 218,
+    "last_push": "2026-11-02",
+    "latest_release": null,
+    "archived": false
+   }
+  },
+  {
+   "id": "myfitnesspal-mcp",
+   "repo": "Mason-Levyy/myfitnesspal-mcp",
+   "url": "https://github.com/Mason-Levyy/myfitnesspal-mcp",
+   "category": "nutrition",
+   "summary": "Unofficial bridge to a MyFitnessPal diary.",
+   "licence": "MIT",
+   "language": "Python",
+   "analysis": {
+    "version": "v0.7.0",
+    "commit": "e93a34a",
+    "commit_date": "2026-12-24",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "yes",
+    "body": "yes",
+    "wearables": "not_found",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "partial",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "partial",
+    "correct": "yes",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "not_found",
+    "export": "yes"
+   },
+   "mcp_tools": {
+    "count": 26,
+    "names": [
+     "fitness_bulk_export",
+     "fitness_clear_food_pin",
+     "fitness_complete_day",
+     "fitness_create_custom_food",
+     "fitness_create_recipe",
+     "fitness_create_saved_meal",
+     "fitness_delete_custom",
+     "fitness_delete_exercise",
+     "fitness_delete_food",
+     "fitness_draft_food",
+     "fitness_get_day",
+     "fitness_get_exercise",
+     "fitness_get_exercise_entries",
+     "fitness_get_note",
+     "fitness_get_trends",
+     "fitness_list_custom",
+     "fitness_list_food_pins",
+     "fitness_log_custom",
+     "fitness_log_feel",
+     "fitness_log_food",
+     "fitness_log_note",
+     "fitness_log_water",
+     "fitness_log_weight",
+     "fitness_modify_food",
+     "fitness_quick_add",
+     "fitness_search_food"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Search a food and log it",
+    "Change or delete diary entries",
+    "Export the history"
+   ],
+   "limits": [
+    "MyFitnessPal has no public interface: it can break",
+    "Needs the browser session of the person"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 53,
+    "last_push": "2026-12-25",
+    "latest_release": "v0.7.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "opengym",
+   "repo": "DuarteSantos8/openGym",
+   "url": "https://github.com/DuarteSantos8/openGym",
+   "category": "training",
+   "summary": "Self-hosted workout tracker with an optional MCP server.",
+   "licence": "AGPL-3.0",
+   "language": "JavaScript",
+   "analysis": {
+    "version": "v1.4.7",
+    "commit": "1160bc00",
+    "commit_date": "2026-12-13",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "yes",
+    "wearables": "not_found",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "not_found",
+    "correct": "yes",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "partial"
+   },
+   "mcp_tools": {
+    "count": 19,
+    "names": [
+     "create_exercise",
+     "create_routine",
+     "delete_routine",
+     "estimate_1rm",
+     "get_bodyweight",
+     "get_measurements",
+     "get_programme",
+     "get_routine",
+     "get_week_plan",
+     "get_workout",
+     "list_favourites",
+     "list_routines",
+     "list_workouts",
+     "log_bodyweight",
+     "log_workout",
+     "muscle_balance",
+     "preview_session",
+     "search_exercises",
+     "update_routine"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Ask about routines, progress and muscle balance",
+    "Create a routine or log a workout"
+   ],
+   "limits": [
+    "MCP server is optional and separate from the app"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 28275,
+    "last_push": "2026-12-30",
+    "latest_release": "v1.4.7",
+    "archived": false
+   }
+  },
+  {
+   "id": "hevy-mcp",
+   "repo": "chrisdoc/hevy-mcp",
+   "url": "https://github.com/chrisdoc/hevy-mcp",
+   "category": "training",
+   "summary": "Workouts, routines and body measures of the Hevy app.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "hevy-mcp@6.2.7",
+    "commit": "e596f7f",
+    "commit_date": "2026-12-24",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "yes",
+    "wearables": "not_found",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "not_found",
+    "correct": "yes",
+    "cards": "not_found",
+    "skills": "yes",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "yes",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 23,
+    "names": []
+   },
+   "person_can": [
+    "Read and analyse workouts",
+    "Create and update routines and workouts"
+   ],
+   "limits": [
+    "Needs Hevy PRO for the API key"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 570,
+    "last_push": "2026-12-28",
+    "latest_release": "hevy-mcp@6.2.7",
+    "archived": false
+   }
+  },
+  {
+   "id": "apple-health-mcp",
+   "repo": "neiltron/apple-health-mcp",
+   "url": "https://github.com/neiltron/apple-health-mcp",
+   "category": "devices",
+   "summary": "Queries on an Apple Health export, on the own computer.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "v1.4.7",
+    "commit": "c8ce3ad",
+    "commit_date": "2026-12-30",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "not_found",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "not_found",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 3,
+    "names": [
+     "health_query",
+     "health_report",
+     "health_schema"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Ask questions on sleep, workouts and activity",
+    "Get a weekly summary"
+   ],
+   "limits": [
+    "Reads CSV made by one specific export app, not the native export"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 584,
+    "last_push": "2026-12-30",
+    "latest_release": "v1.4.7",
+    "archived": false
+   }
+  },
+  {
+   "id": "apple-health-mcp-server",
+   "repo": "the-momentum/apple-health-mcp-server",
+   "url": "https://github.com/the-momentum/apple-health-mcp-server",
+   "category": "devices",
+   "summary": "Explores an Apple Health export with different databases.",
+   "licence": "MIT",
+   "language": "Python",
+   "analysis": {
+    "version": "0.1.0",
+    "commit": "638e05a",
+    "commit_date": "2026-07-09",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "not_found",
+    "wearables": "yes",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "partial",
+    "http": "partial",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Search records and see statistics by type"
+   ],
+   "limits": [
+    "The authors moved on to Open Wearables"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 297,
+    "last_push": "2026-07-09",
+    "latest_release": "0.1.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "apple-health-ai-bridge",
+   "repo": "roian6/apple-health-ai-bridge",
+   "url": "https://github.com/roian6/apple-health-ai-bridge",
+   "category": "devices",
+   "summary": "iPhone app that syncs Apple Health to a local database served over MCP.",
+   "licence": "Apache-2.0",
+   "language": "Swift",
+   "analysis": {
+    "version": "receiver-v1.4.0",
+    "commit": "cc70c45",
+    "commit_date": "2026-12-30",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "yes",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "not_found",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "not_found",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Ask about sleep, heart and training without manual exports"
+   ],
+   "limits": [
+    "Needs an own Mac or Linux computer"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 57,
+    "last_push": "2026-12-30",
+    "latest_release": "receiver-v1.4.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "pulshealth",
+   "repo": "PulsHealth/pulshealth",
+   "url": "https://github.com/PulsHealth/pulshealth",
+   "category": "devices",
+   "summary": "Apple Health to files or to an own database, with dashboard and read-only MCP.",
+   "licence": "Apache-2.0",
+   "language": "Swift",
+   "analysis": {
+    "version": "v0.5.0",
+    "commit": "fda68b9",
+    "commit_date": "2026-12-30",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "partial",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "yes"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Sync the phone to an own server",
+    "Export files",
+    "Let an assistant read"
+   ],
+   "limits": [
+    "Server is a pre-release"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 36,
+    "last_push": "2026-12-31",
+    "latest_release": "v0.5.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "open-health-sync",
+   "repo": "soma-intelligence/open-health-sync",
+   "url": "https://github.com/soma-intelligence/open-health-sync",
+   "category": "devices",
+   "summary": "One interface over many devices and services, self-hosted.",
+   "licence": "AGPL-3.0",
+   "language": "Go",
+   "analysis": {
+    "version": "v0.2.0",
+    "commit": "9999282",
+    "commit_date": "2026-12-23",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "yes",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "yes",
+    "body": "partial",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "yes",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Compare sources for the same day",
+    "Read labs, sleep, workouts and tags over MCP"
+   ],
+   "limits": [
+    "Made for developers: setup by command line"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 104,
+    "last_push": "2026-12-27",
+    "latest_release": "v0.2.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "freereps",
+   "repo": "meltforce/FreeReps",
+   "url": "https://github.com/meltforce/FreeReps",
+   "category": "devices",
+   "summary": "Self-hosted server and dashboard for Apple Health and strength training.",
+   "licence": "MIT",
+   "language": "Go",
+   "analysis": {
+    "version": "2.7.1",
+    "commit": "a74d1e7",
+    "commit_date": "2026-12-31",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "yes",
+    "supplements": "not_found",
+    "nutrition": "yes",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "yes",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Correlate any two metrics",
+    "Read medicines, sleep, ECG and training sets over MCP"
+   ],
+   "limits": [
+    "Correlation is shown as such: it does not prove a cause"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 42,
+    "last_push": "2026-12-31",
+    "latest_release": "2.7.1",
+    "archived": false
+   }
+  },
+  {
+   "id": "quantified-self-mcp",
+   "repo": "Thecimal/quantified-self-mcp",
+   "url": "https://github.com/Thecimal/quantified-self-mcp",
+   "category": "devices",
+   "summary": "Personal exports with quality checks and a label on how strong each claim is.",
+   "licence": "MIT",
+   "language": "Python",
+   "analysis": {
+    "version": "v0.13.0",
+    "commit": "e6fefcd",
+    "commit_date": "2026-12-30",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "not_found",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "yes"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Ask why a metric changed, with gaps and device changes shown",
+    "Keep all computation on the own machine"
+   ],
+   "limits": [
+    "Local use"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 45,
+    "last_push": "2026-12-30",
+    "latest_release": "v0.13.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "whoop-mcp",
+   "repo": "shashankswe2020-ux/whoop-mcp",
+   "url": "https://github.com/shashankswe2020-ux/whoop-mcp",
+   "category": "devices",
+   "summary": "WHOOP recovery, sleep, strain and workouts.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "v1.1.0",
+    "commit": "fb549be",
+    "commit_date": "2026-11-10",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "yes",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 25,
+    "names": [
+     "annotate_workout",
+     "audit_performance_data",
+     "compare_periods",
+     "get_baselines",
+     "get_body_measurement",
+     "get_calendar",
+     "get_cycle_by_id",
+     "get_cycle_collection",
+     "get_hyrox_performance",
+     "get_hyrox_session_report",
+     "get_profile",
+     "get_race_readiness",
+     "get_recovery_collection",
+     "get_sleep_by_id",
+     "get_sleep_collection",
+     "get_sleep_debt",
+     "get_today",
+     "get_trend",
+     "get_triathlon_performance",
+     "get_weekly_summary",
+     "get_workout_by_id",
+     "get_workout_collection",
+     "log_race_result",
+     "open_performance_dashboard",
+     "verify_claim"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Ask for today, a trend or a weekly review",
+    "Check a claim against the own data"
+   ],
+   "limits": [
+    "Unofficial; needs a WHOOP developer app",
+    "Remote use must be deployed by the person"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 192,
+    "last_push": "2026-12-18",
+    "latest_release": "v1.1.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "garmin-personal-mcp",
+   "repo": "Mason-Levyy/garmin-personal-mcp",
+   "url": "https://github.com/Mason-Levyy/garmin-personal-mcp",
+   "category": "devices",
+   "summary": "Garmin data through the official Personal API, read only.",
+   "licence": "MIT",
+   "language": "Python",
+   "analysis": {
+    "version": "v0.7.0",
+    "commit": "3039209",
+    "commit_date": "2026-12-26",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "yes",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "partial",
+    "reference": "not_found",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 30,
+    "names": [
+     "garmin_analyze_activity",
+     "garmin_download_activity",
+     "garmin_get_activity",
+     "garmin_get_activity_laps",
+     "garmin_get_activity_types",
+     "garmin_get_activity_workouts",
+     "garmin_get_body_battery",
+     "garmin_get_daily_summaries",
+     "garmin_get_daily_summary",
+     "garmin_get_day",
+     "garmin_get_fitness_age",
+     "garmin_get_food_log",
+     "garmin_get_heart_rate",
+     "garmin_get_heart_rate_zones",
+     "garmin_get_hrv",
+     "garmin_get_hrv_summaries",
+     "garmin_get_hydration",
+     "garmin_get_menstrual_cycle",
+     "garmin_get_menstrual_day",
+     "garmin_get_profile",
+     "garmin_get_sleep",
+     "garmin_get_sleep_summaries",
+     "garmin_get_spo2",
+     "garmin_get_steps",
+     "garmin_get_stress",
+     "garmin_get_vo2_max",
+     "garmin_get_weight",
+     "garmin_get_weight_goals",
+     "garmin_get_wellness_activities",
+     "garmin_search_activities"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Ask about sleep, HRV, Body Battery or one run"
+   ],
+   "limits": [
+    "Read only",
+    "Needs a personal API key"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 114,
+    "last_push": "2026-12-30",
+    "latest_release": "v0.7.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "google-health-mcp",
+   "repo": "davidmosiah/google-health-mcp",
+   "url": "https://github.com/davidmosiah/google-health-mcp",
+   "category": "devices",
+   "summary": "Google Health API: Fitbit, Pixel Watch and partners, run locally.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "v0.8.0",
+    "commit": "0475177",
+    "commit_date": "2026-12-30",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "partial",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "yes",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "not_found",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 26,
+    "names": [
+     "google_health_agent_manifest",
+     "google_health_cache_status",
+     "google_health_capabilities",
+     "google_health_connection_status",
+     "google_health_daily_rollup",
+     "google_health_daily_summary",
+     "google_health_data_inventory",
+     "google_health_data_type_coverage",
+     "google_health_demo",
+     "google_health_exchange_code",
+     "google_health_get_auth_url",
+     "google_health_get_identity",
+     "google_health_get_profile",
+     "google_health_get_settings",
+     "google_health_list_data_points",
+     "google_health_list_data_types",
+     "google_health_onboarding",
+     "google_health_privacy_audit",
+     "google_health_profile_get",
+     "google_health_profile_update",
+     "google_health_quickstart",
+     "google_health_reconcile_data_points",
+     "google_health_revoke_access",
+     "google_health_rollup",
+     "google_health_weekly_summary",
+     "google_health_wellness_context"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Get daily and weekly summaries",
+    "Check which data are available"
+   ],
+   "limits": [
+    "Beta",
+    "Remote connection only on the same machine"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 97,
+    "last_push": "2026-12-30",
+    "latest_release": "v0.8.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "withings-mcp",
+   "repo": "akutishevsky/withings-mcp",
+   "url": "https://github.com/akutishevsky/withings-mcp",
+   "category": "devices",
+   "summary": "Withings scales, sleep, heart and activity.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": null,
+    "commit": "52cdce4",
+    "commit_date": "2026-12-12",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "yes",
+    "wearables": "yes",
+    "workouts": "yes",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "yes",
+    "reference": "not_found",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "not_found",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "yes",
+    "self_host": "not_found",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 13,
+    "names": [
+     "get_activity",
+     "get_heart_signal",
+     "get_hrv",
+     "get_intraday_activity",
+     "get_measures",
+     "get_sleep",
+     "get_sleep_summary",
+     "get_stetho_signal",
+     "get_user_devices",
+     "get_user_goals",
+     "get_workouts",
+     "list_heart_records",
+     "list_stetho_records"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Ask about weight, sleep and heart records"
+   ],
+   "limits": [
+    "Personal project, offered as is"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 51,
+    "last_push": "2026-12-12",
+    "latest_release": null,
+    "archived": false
+   }
+  },
+  {
+   "id": "medical-terminologies-mcp",
+   "repo": "SidneyBissoli/medical-terminologies-mcp",
+   "url": "https://github.com/SidneyBissoli/medical-terminologies-mcp",
+   "category": "reference",
+   "summary": "ICD-11, ICF, LOINC, RxNorm, MeSH, ATC and CID-10 behind one server.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "v5.2.2",
+    "commit": "025d578",
+    "commit_date": "2026-12-30",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "yes",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "not_found",
+    "wearables": "not_found",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "not_found",
+    "reference": "yes",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "not_found",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 37,
+    "names": [
+     "atc_classify",
+     "atc_lookup",
+     "atc_members",
+     "compose_functioning",
+     "find_equivalent",
+     "harmonize_terms",
+     "icf_lookup",
+     "icf_search",
+     "loinc_answers",
+     "loinc_details",
+     "loinc_panels",
+     "loinc_search",
+     "map_icd10_to_icd11",
+     "match_value_set",
+     "mesh_descriptor",
+     "mesh_qualifiers",
+     "mesh_search",
+     "mesh_tree",
+     "rxnorm_classes",
+     "rxnorm_concept",
+     "rxnorm_ingredients",
+     "rxnorm_ndc",
+     "rxnorm_search",
+     "terminology_diff",
+     "terminology_versions",
+     "validate_codes"
+    ],
+    "names_complete": false
+   },
+   "person_can": [
+    "Find a code, map ICD-10 to ICD-11, compare versions"
+   ],
+   "limits": [
+    "Each terminology keeps its own licence"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 19,
+    "last_push": "2026-12-30",
+    "latest_release": "v5.2.2",
+    "archived": false
+   }
+  },
+  {
+   "id": "pubcrawl",
+   "repo": "nickjlamb/pubcrawl",
+   "url": "https://github.com/nickjlamb/pubcrawl",
+   "category": "reference",
+   "summary": "PubMed, Europe PMC, US and UK medicine labels and clinical trials.",
+   "licence": "MIT",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "v2.11.1",
+    "commit": "0c59d2d",
+    "commit_date": "2026-12-14",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "yes",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "not_found",
+    "wearables": "not_found",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "not_found",
+    "reference": "yes",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "yes",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "not_found",
+    "hosted": "partial",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 15,
+    "names": [
+     "check_references",
+     "compare_labels",
+     "find_related",
+     "format_citation",
+     "get_abstract",
+     "get_full_text",
+     "get_smpc",
+     "get_trial",
+     "get_uspi",
+     "resolve_drug_name",
+     "search_by_indication",
+     "search_europepmc",
+     "search_pubmed",
+     "search_trials",
+     "trending_papers"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Search literature with verifiable identifiers",
+    "Compare US and UK labels of a medicine"
+   ],
+   "limits": [
+    "For information, not personal data"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 17,
+    "last_push": "2026-12-14",
+    "latest_release": "v2.11.1",
+    "archived": false
+   }
+  },
+  {
+   "id": "open-drug-data-mcp",
+   "repo": "knorby/open-drug-data-mcp",
+   "url": "https://github.com/knorby/open-drug-data-mcp",
+   "category": "reference",
+   "summary": "Open data on medicines, supplements and cosmetics, with citations.",
+   "licence": "Apache-2.0",
+   "language": "TypeScript",
+   "analysis": {
+    "version": "v0.1.1",
+    "commit": "8ab4652",
+    "commit_date": "2026-12-28",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "yes",
+    "supplements": "yes",
+    "nutrition": "not_found",
+    "body": "not_found",
+    "wearables": "not_found",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "not_found",
+    "reference": "yes",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "yes",
+    "stdio": "yes",
+    "http": "not_found",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "not_found",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 6,
+    "names": [
+     "drugdata_get_ingredient",
+     "drugdata_get_product",
+     "drugdata_ping",
+     "drugdata_search_ingredients",
+     "drugdata_search_products",
+     "drugdata_search_references"
+    ],
+    "names_complete": true
+   },
+   "person_can": [
+    "Search a product or an ingredient",
+    "Resolve identifiers across databases"
+   ],
+   "limits": [
+    "Local use, read only"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 1,
+    "last_push": "2026-12-29",
+    "latest_release": "v0.1.1",
+    "archived": false
+   }
+  },
+  {
+   "id": "wso2-fhir-mcp-server",
+   "repo": "wso2/fhir-mcp-server",
+   "url": "https://github.com/wso2/fhir-mcp-server",
+   "category": "standards",
+   "summary": "Connects an assistant to any FHIR server.",
+   "licence": "Apache-2.0",
+   "language": "Python",
+   "analysis": {
+    "version": "0.11.0",
+    "commit": "25a1e0b",
+    "commit_date": "2026-11-06",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "yes",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "not_found",
+    "wearables": "not_found",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "not_found",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "partial",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Search, read and write clinical resources"
+   ],
+   "limits": [
+    "Made for integrators"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 145,
+    "last_push": "2026-11-06",
+    "latest_release": "0.11.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "the-momentum-fhir-mcp-server",
+   "repo": "the-momentum/fhir-mcp-server",
+   "url": "https://github.com/the-momentum/fhir-mcp-server",
+   "category": "standards",
+   "summary": "FHIR resources plus search in documents and LOINC lookup.",
+   "licence": "MIT",
+   "language": "Python",
+   "analysis": {
+    "version": "0.1.0",
+    "commit": "df048bc",
+    "commit_date": "2025-10-13",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "yes",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "not_found",
+    "wearables": "not_found",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "not_found",
+    "reference": "yes",
+    "write": "yes",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "not_found",
+    "stdio": "yes",
+    "http": "not_found",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Read and change FHIR resources",
+    "Search the text of documents"
+   ],
+   "limits": [
+    "Document search uses an external service (Pinecone)",
+    "No change since October 2025"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 102,
+    "last_push": "2025-10-23",
+    "latest_release": "0.1.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "healthclawguardrails",
+   "repo": "aks129/HealthClawGuardrails",
+   "url": "https://github.com/aks129/HealthClawGuardrails",
+   "category": "standards",
+   "summary": "Reference implementation of privacy and safety checks between an assistant and a FHIR server.",
+   "licence": "MIT",
+   "language": "Python",
+   "analysis": {
+    "version": "v2.1.0",
+    "commit": "f537b08",
+    "commit_date": "2026-12-27",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "yes",
+    "lab_files": "not_found",
+    "clinical_records": "yes",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "not_found",
+    "wearables": "not_found",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "yes",
+    "trends": "not_found",
+    "reference": "not_found",
+    "write": "yes",
+    "confirm": "yes",
+    "correct": "not_found",
+    "cards": "yes",
+    "skills": "yes",
+    "stdio": "yes",
+    "http": "yes",
+    "oauth": "yes",
+    "hosted": "partial",
+    "self_host": "yes",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": 29,
+    "names": [
+     "action_commit",
+     "action_propose",
+     "action_status",
+     "care_gaps",
+     "context_get",
+     "curatr_apply_fix",
+     "curatr_evaluate",
+     "fhir_commit_write",
+     "fhir_compiled_truth",
+     "fhir_get_token",
+     "fhir_interpret_labs",
+     "fhir_lastn",
+     "fhir_permission_evaluate",
+     "fhir_propose_write",
+     "fhir_read",
+     "fhir_search",
+     "fhir_seed",
+     "fhir_stats",
+     "fhir_subscription_topics",
+     "fhir_validate",
+     "guardrail_conformance",
+     "propose_action",
+     "questionnaire_extract",
+     "questionnaire_populate",
+     "rx_transfer_request",
+     "shl_generate",
+     "sources_check",
+     "wearables_sync_status"
+    ],
+    "names_complete": false
+   },
+   "person_can": [
+    "Remove personal identifiers before the assistant sees data",
+    "Propose a change first, commit it after",
+    "Keep an audit trail"
+   ],
+   "limits": [
+    "The authors state that no clinician has signed off yet"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 37,
+    "last_push": "2026-12-30",
+    "latest_release": "v2.1.0",
+    "archived": false
+   }
+  },
+  {
+   "id": "health-agent-environment",
+   "repo": "thetahealth/Health-Agent-Environment",
+   "url": "https://github.com/thetahealth/Health-Agent-Environment",
+   "category": "testing",
+   "summary": "Synthetic patients with a known truth and questions, to test health assistants.",
+   "licence": "MIT",
+   "language": "Python",
+   "analysis": {
+    "version": "v2.0.0",
+    "commit": "3b889f2",
+    "commit_date": "2026-12-25",
+    "date": "2026-12-31",
+    "method": "README and source code read; not installed"
+   },
+   "features": {
+    "labs": "not_found",
+    "lab_files": "not_found",
+    "clinical_records": "not_found",
+    "medicines": "not_found",
+    "supplements": "not_found",
+    "nutrition": "not_found",
+    "body": "not_found",
+    "wearables": "not_found",
+    "workouts": "not_found",
+    "genome": "not_found",
+    "symptoms": "not_found",
+    "due_plan": "not_found",
+    "trends": "not_found",
+    "reference": "yes",
+    "write": "not_found",
+    "confirm": "not_found",
+    "correct": "not_found",
+    "cards": "not_found",
+    "skills": "yes",
+    "stdio": "yes",
+    "http": "not_found",
+    "oauth": "not_found",
+    "hosted": "not_found",
+    "self_host": "not_found",
+    "export": "not_found"
+   },
+   "mcp_tools": {
+    "count": null,
+    "names": []
+   },
+   "person_can": [
+    "Measure an agent on 300 questions",
+    "Look up conditions, symptoms and tests with their public source"
+   ],
+   "limits": [
+    "A test tool, not for patients"
+   ],
+   "monitor": {
+    "checked": "2026-12-31",
+    "stars": 343,
+    "last_push": "2026-12-25",
+    "latest_release": "v2.0.0",
+    "archived": false
+   }
+  }
+ ]
+}
